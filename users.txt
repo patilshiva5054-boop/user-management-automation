@@ -1,0 +1,4 @@
+# Developer accounts
+Arun; dev,www-data
+Rohit; sudo
+Shivanagouda; sudo,dev,www-data
